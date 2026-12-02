@@ -26,7 +26,7 @@ AI products, voice agents and custom software for growing businesses. Founded in
 
 <div align="center">
 
-| 20+ | 60K+ | 50+ | 100+ |
+| 20+ | 60K+ | 50+ | 32+ |
 | :---: | :---: | :---: | :---: |
 | clients served | AI calls handled every day | businesses running on OmniKit | languages our voice agents speak |
 
@@ -47,7 +47,7 @@ Selected client work. See the full project wall at **[sct.technology/work](https
 
 | Project | Industry | What we built | Highlights |
 | --- | --- | --- | --- |
-| **[iCall](https://icalls.ai)** | AI voice agents | Voice agent platform that answers and makes calls in 100+ languages, with voice cloning | Voice AI · LLMs · telephony · event-driven orchestration · CRM webhooks |
+| **[iCall](https://icalls.ai)** | AI voice agents | Voice agent platform that answers and makes calls in 32+ languages, with voice cloning | Voice AI · LLMs · telephony · event-driven orchestration · CRM webhooks |
 | **iPal** | AI workflow automation | AI assistant that reads documents, messages and data, then plans and completes tasks in connected tools | LLM workflows · background workers · tool integrations |
 | **[QuikLearn](https://quiklearn.ai)** | EdTech | AI learning platform with historical tutors for grades 2 to 12 | AI tutors in a 3D world · React Native · PostgreSQL · Redis |
 | **Equiyou** | Equestrian | Yard management for horses, owners, bookings, health and billing | Web + tablet SaaS · booking calendar · medication schedules · invoicing |
