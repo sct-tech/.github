@@ -74,7 +74,16 @@ Talk to a live AI agent for your industry on **[sct.technology](https://sct.tech
 
 ## 🧭 How we work
 
-**1. Discover** goals, users and systems → **2. Roadmap** scope, timeline and cost → **3. Build** in fast sprints with weekly demos → **4. Launch** deploy, test and go live → **5. Support** monitor and improve
+<div align="center">
+
+| 🔍 | 🗺️ | ⚡ | 🚀 | 🛡️ |
+| :---: | :---: | :---: | :---: | :---: |
+| **01 · Discover** | **02 · Roadmap** | **03 · Build** | **04 · Launch** | **05 · Support** |
+| Goals, users and systems | Scope, timeline and cost | Fast sprints with weekly demos | Deploy, test and go live | Monitor and keep improving |
+
+<sub>One team owns it end to end: frontend, backend and CI/CD, with zero-downtime deployments.</sub>
+
+</div>
 
 ## 🏥 Industries we serve
 
