@@ -49,7 +49,7 @@ Selected client work. See the full project wall at **[sct.technology/work](https
 | --- | --- | --- | --- |
 | **[iCall](https://icalls.ai)** | AI voice agents | Voice agent platform that answers and makes calls in 32+ languages, with voice cloning | Voice AI · LLMs · telephony · event-driven orchestration · CRM webhooks |
 | **iPal** | AI workflow automation | AI assistant that reads documents, messages and data, then plans and completes tasks in connected tools | LLM workflows · background workers · tool integrations |
-| **[QuikLearn](https://quiklearn.ai)** | EdTech | AI learning platform with historical tutors for grades 2 to 12 | AI tutors in a 3D world · React Native · PostgreSQL · Redis |
+| **[QuikLearn](https://quiklearn.ai)** | EdTech | AI learning platform for grades 2 to 12 that pairs school-aligned lessons with 60+ immersive 3D worlds and historical AI tutors ([try the demo](https://app-demo.quiklearn.ai/)) | 24/7 AI homework help · unlimited practice · progress analytics · rewards · React Native · PostgreSQL · Redis |
 | **Equiyou** | Equestrian | Yard management for horses, owners, bookings, health and billing | Web + tablet SaaS · booking calendar · medication schedules · invoicing |
 | **Volleyfi** | Sports clubs | SaaS for volleyball clubs: teams, schedules, attendance and membership fees | Web + mobile SaaS · payments · player and parent messaging |
 | **[Rovevia](https://rovevia.sct.technology)** | Travel | Find people to travel with, launching in Gujarat and Maharashtra | Mobile app · maps · SOS · check-ins · live location |
