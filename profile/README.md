@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.sct.technology">
+<a href="https://sct.technology">
   <img src="https://github.com/sct-tech.png" alt="SCT logo" width="110" />
 </a>
 
@@ -8,12 +8,13 @@
 
 **We turn your ideas into reality.**
 
-AI-native products and engineering services for growing businesses. Founded in 2023 in Surat, India.
+AI products, voice agents and custom software for growing businesses. Founded in 2023 in Surat, India.
 
-[![Website](https://img.shields.io/badge/Website-sct.technology-0B3D91?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.sct.technology)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sct--tech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/sct-tech)
-[![Email](https://img.shields.io/badge/Email-contactus%40sct.technology-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contactus@sct.technology)
+[![Website](https://img.shields.io/badge/Website-sct.technology-0B3D91?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sct.technology)
+[![Our work](https://img.shields.io/badge/Portfolio-See_our_work-111827?style=for-the-badge&logo=behance&logoColor=white)](https://sct.technology/work)
 [![Book a call](https://img.shields.io/badge/Book_a_call-Calendly-006BFF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/royparth/omnikit)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat_with_us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919427894598)
+[![Email](https://img.shields.io/badge/Email-contactus%40sct.technology-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contactus@sct.technology)
 
 </div>
 
@@ -21,13 +22,13 @@ AI-native products and engineering services for growing businesses. Founded in 2
 
 ## 👋 About us
 
-**SCT** started in 2023 as a software consultancy and has grown into a product company. We build AI that talks to customers, and we take full ownership of the products we build for clients, from frontend and backend to CI/CD.
+**SCT** started in 2023 as a software consultancy and has grown into a product company. We build AI that talks to customers (voice agents, chat agents and AI video presenters) and we take full ownership of the products we build for clients, from frontend and backend to CI/CD and zero-downtime deployments.
 
 <div align="center">
 
-| 12+ | 20+ | 12+ | < 24h |
+| 20+ | 60K+ | 50+ | 100+ |
 | :---: | :---: | :---: | :---: |
-| customers | businesses using our AI solutions | countries served by OmniKit | to get a first AI agent live |
+| clients served | AI calls handled every day | businesses running on OmniKit | languages our voice agents speak |
 
 </div>
 
@@ -35,54 +36,82 @@ AI-native products and engineering services for growing businesses. Founded in 2
 
 | Product | What it does | Status |
 | --- | --- | --- |
-| **[OmniKit](https://omnikit.live)** | Unified AI communication platform. WhatsApp, Instagram, SMS, web chat and AI voice agents in one dashboard, with chatbots and automated campaigns. | 🟢 Live |
-| **[HoloTalk](https://www.sct.technology/holotalk/)** | AI video presence for product demos, customer support, guided onboarding and sales, built for demo zones, experience centres and retail. | 🟢 Live |
-| **[SCT CRM](https://crm.sct.technology)** | Manage leads, sales pipelines and customer conversations, with AI insights and email integration. | 🟢 Live |
-| **[Employee Connect](https://www.sct.technology/products/)** | Internal workspace for HR and teams: team chat, task management, attendance tracking and an HR dashboard. | 🟡 Coming soon |
+| **[OmniKit](https://omnikit.live)** | One AI agent that answers calls and messages across voice, WhatsApp, Instagram, Facebook, SMS, web chat and email, with a unified inbox, campaigns and calendar booking. Live in about 10 minutes. | 🟢 Live |
+| **[HoloTalk](https://sct.technology/products/holotalk)** | Real-time AI video presenters for demos, support and sales, on kiosks, in stores and on the web. | 🟢 Live |
+| **[SCT CRM](https://sct.technology/products/crm)** | Track leads, deals and follow-ups in a clear sales pipeline. | 🟢 Live |
+| **[OneeZ](https://sct.technology/products/oneez)** | AI marketing tool that plans content, posts to Instagram and turns phone photos into reels and product images. | 🟡 Launching soon |
+
+## 💼 Portfolio
+
+Selected client work. See the full project wall at **[sct.technology/work](https://sct.technology/work)**.
+
+| Project | Industry | What we built | Highlights |
+| --- | --- | --- | --- |
+| **[iCall](https://icalls.ai)** | AI voice agents | Voice agent platform that answers and makes calls in 100+ languages, with voice cloning | Voice AI · LLMs · telephony · event-driven orchestration · CRM webhooks |
+| **iPal** | AI workflow automation | AI assistant that reads documents, messages and data, then plans and completes tasks in connected tools | LLM workflows · background workers · tool integrations |
+| **[QuikLearn](https://quiklearn.ai)** | EdTech | AI learning platform with historical tutors for grades 2 to 12 | AI tutors in a 3D world · React Native · PostgreSQL · Redis |
+| **Equiyou** | Equestrian | Yard management for horses, owners, bookings, health and billing | Web + tablet SaaS · booking calendar · medication schedules · invoicing |
+| **Volleyfi** | Sports clubs | SaaS for volleyball clubs: teams, schedules, attendance and membership fees | Web + mobile SaaS · payments · player and parent messaging |
+| **[Rovevia](https://rovevia.sct.technology)** | Travel | Find people to travel with, launching in Gujarat and Maharashtra | Mobile app · maps · SOS · check-ins · live location |
+| **[Flexi Connect](https://flexiconnect.in)** | Community marketplace | Verified members swap tickets, book expert consultations, compare insurance and plan tours | Android app · website · document verification · reputation scores |
+| **[Bright Quotes](https://brightquotes.co.uk)** | Consumer app | Daily quotes by author or emotion on iOS, Android and the web | Mobile apps · website · reminders · shareable quote cards |
+| **[OmniKit](https://omnikit.live)** | Retail · healthcare · real estate | Our own omnichannel AI agent platform that captures leads and books appointments | Real-time voice pipeline · WhatsApp Business API · CRM and calendar integrations |
+
+### 🎙️ Try our voice agents
+
+Talk to a live AI agent for your industry on **[sct.technology](https://sct.technology)**: banking, education, healthcare, transportation and customer support. You can also walk through our **[virtual 3D office](https://sct.technology/office?enter=1)**.
 
 ## 🛠️ What we do
 
-- 🤖 **AI development**: custom AI models, system integration and ongoing support
-- 🧠 **AI automation and agents**: agents that handle customer conversations, data processing and business logic around the clock
-- 🌐 **Web development**: web applications, SaaS, CRM and ERP systems
-- 📱 **Mobile apps**: iOS and Android, from MVP to enterprise
-- 🎨 **UI/UX design**: from concept and information architecture to visual identity and interfaces
-- 👩‍💻 **Dedicated teams**: developers for short-term, long-term or permanent engagements
-- ☁️ **Cloud and DevOps**: CI/CD, containers, monitoring and zero-downtime deployments
+- 🤖 **AI and automation**: AI agents, chatbots, knowledge bases and workflow automation for routine work
+- 📞 **Voice AI**: 24/7 inbound and outbound voice agents for calls, bookings and support
+- 🌐 **Web and app development**: web and mobile apps, client portals and internal tools
+- ☁️ **SaaS development**: multi-tenant products with authentication, billing and integrations
+- 🔌 **API integrations**: connecting CRM, telephony and messaging platforms
+- 🚢 **Frontend, backend and CI/CD**: full-stack ownership with zero-downtime deployments
+- 📣 **Digital marketing** *(new)*: paid ads, reels, posts and social media management across Instagram, Facebook, LinkedIn and TikTok
+
+## 🧭 How we work
+
+**1. Discover** goals, users and systems → **2. Roadmap** scope, timeline and cost → **3. Build** in fast sprints with weekly demos → **4. Launch** deploy, test and go live → **5. Support** monitor and improve
 
 ## 🏥 Industries we serve
 
-Healthcare · Education · Fintech · Retail · Customer support · Enterprise operations
+Healthcare · Education · Banking and fintech · Retail · Real estate · Transportation · Travel · Sports · Customer support
 
 ## 🧰 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,python,flutter,docker,githubactions,aws,gcp,azure&perline=11" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,py,flutter,docker,githubactions,aws,gcp,azure" alt="Tech stack" />
 </p>
 
-Also: React Native · WebRTC · n8n · AutoGen · conversational and voice AI
+Also: React Native · LLMs · real-time voice · SIP/VoIP and telephony · WhatsApp and Instagram APIs · WebRTC · n8n · AutoGen · CRM integrations · PostgreSQL · Redis
 
 ## 🤝 Trusted by
 
-OmniKit · Maeen Group · CareTalk · QuikLearn · iCall · Gopala · ServicePack · QuickSmart · Qaruh · WebCastle
+OmniKit · Maeen Group · QuikLearn · iCall · Volleyfi · Equiyou · Bright Quotes · Flexi Connect · Gopala · ServicePack · QuickSmart · Qaruh
 
-## 💡 What we value
+**What clients say**
 
-**Customer first** · **AI-native** · **Trust and security** · **Speed to value** · **Continuous innovation**
+- **OmniKit.ai, CTO**: SCT took full ownership of frontend, backend and CI/CD, shipping with zero-downtime deployments.
+- **Maeen Group, Director of Digital Transformation**: the OmniKit SaaS platform gave their diversified group one unified digital ecosystem.
+
+Read the full testimonials on [sct.technology](https://sct.technology).
 
 ## 📬 Work with us
 
 Have an idea? Let's build it together.
 
-- 🌐 [www.sct.technology](https://www.sct.technology)
-- 📧 [contactus@sct.technology](mailto:contactus@sct.technology)
+- 🚀 [Start a project](https://sct.technology/contact)
 - 📅 [Book a call](https://calendly.com/royparth/omnikit)
-- 💼 [We're hiring](https://www.sct.technology/career/)
-- 📍 616, The Future Corner, Sarthana, Surat, Gujarat 395006, India
+- 💬 [WhatsApp +91 94278 94598](https://wa.me/919427894598)
+- 📧 [contactus@sct.technology](mailto:contactus@sct.technology)
+- 💼 [We're hiring](https://sct.technology/contact?tab=job)
+- 📍 616, The Future Corner, Near 300 Ft Ring Road, Gadhpur Road, Sarthana, Surat, Gujarat 395006, India
 
 <div align="center">
 
-[Instagram](https://www.instagram.com/shreejiconsultancytechnology/) · [Facebook](https://www.facebook.com/people/Shreeji-Consultancy-Technology/61585593994974/) · [LinkedIn](https://www.linkedin.com/company/sct-tech/) · [Blog](https://www.sct.technology/blog/)
+[Instagram](https://www.instagram.com/shreejiconsultancytechnology/) · [Facebook](https://www.facebook.com/people/Shreeji-Consultancy-Technology/61585593994974/) · [LinkedIn](https://www.linkedin.com/company/sct-tech/)
 
 <sub>© Shreeji Consultancy Technology · Built with ❤️ in India</sub>
 
