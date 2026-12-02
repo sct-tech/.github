@@ -39,7 +39,7 @@ AI products, voice agents and custom software for growing businesses. Founded in
 | **[OmniKit](https://omnikit.live)** | One AI agent that answers calls and messages across voice, WhatsApp, Instagram, Facebook, SMS, web chat and email, with a unified inbox, campaigns and calendar booking. Live in about 10 minutes. | 🟢 Live |
 | **[HoloTalk](https://sct.technology/products/holotalk)** | Real-time AI video presenters for demos, support and sales, on kiosks, in stores and on the web. | 🟢 Live |
 | **[SCT CRM](https://sct.technology/products/crm)** | Track leads, deals and follow-ups in a clear sales pipeline. | 🟢 Live |
-| **[OneeZ](https://sct.technology/products/oneez)** | AI marketing tool that plans content, posts to Instagram and turns phone photos into reels and product images. | 🟡 Launching soon |
+| **[OneeZ](https://oneez.in)** | *It plans. It posts. It shoots.* AI marketing for local shops: plans a month of content around festivals and offers, posts to Instagram daily, and turns phone photos into reels and model product shots. Captions in English, Hindi or Hinglish, with review-first or Auto Pilot modes. | 🆕 New |
 
 ## 💼 Portfolio
 
@@ -55,6 +55,7 @@ Selected client work. See the full project wall at **[sct.technology/work](https
 | **[Rovevia](https://rovevia.sct.technology)** | Travel | Find people to travel with, launching in Gujarat and Maharashtra | Mobile app · maps · SOS · check-ins · live location |
 | **[Flexi Connect](https://flexiconnect.in)** | Community marketplace | Verified members swap tickets, book expert consultations, compare insurance and plan tours | Android app · website · document verification · reputation scores |
 | **[Bright Quotes](https://brightquotes.co.uk)** | Consumer app | Daily quotes by author or emotion on iOS, Android and the web | Mobile apps · website · reminders · shareable quote cards |
+| **[OneeZ](https://oneez.in)** (own product) | Local retail · salons · cafés | AI marketing service that plans, posts and shoots content for small shops | Generative AI reels and product photoshoots · Instagram auto-posting · multilingual captions |
 | **[OmniKit](https://omnikit.live)** | Retail · healthcare · real estate | Our own omnichannel AI agent platform that captures leads and books appointments | Real-time voice pipeline · WhatsApp Business API · CRM and calendar integrations |
 
 ### 🎙️ Try our voice agents
