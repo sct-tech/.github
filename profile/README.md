@@ -14,6 +14,7 @@ AI products, voice agents and custom software for growing businesses. Founded in
 [![Our work](https://img.shields.io/badge/Portfolio-See_our_work-111827?style=for-the-badge&logo=behance&logoColor=white)](https://sct.technology/work)
 [![Book a call](https://img.shields.io/badge/Book_a_call-Calendly-006BFF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/royparth/omnikit)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat_with_us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919173230295)
+![Call](https://img.shields.io/badge/%F0%9F%93%9E_Call-%2B91_91732_30295-F59E0B?style=for-the-badge)
 [![Email](https://img.shields.io/badge/Email-contactus%40sct.technology-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contactus@sct.technology)
 
 </div>
@@ -108,6 +109,7 @@ Have an idea? Let's build it together.
 - 🚀 [Start a project](https://sct.technology/contact)
 - 📅 [Book a call](https://calendly.com/royparth/omnikit)
 - 💬 [WhatsApp +91 91732 30295](https://wa.me/919173230295)
+- 📞 Call: **+91 91732 30295**
 - 📧 [contactus@sct.technology](mailto:contactus@sct.technology)
 - 💼 [We're hiring](https://sct.technology/contact?tab=job)
 - 📍 616, The Future Corner, Near 300 Ft Ring Road, Gadhpur Road, Sarthana, Surat, Gujarat 395006, India
