@@ -92,13 +92,6 @@ Also: React Native · LLMs · real-time voice · SIP/VoIP and telephony · Whats
 
 OmniKit · Maeen Group · QuikLearn · iCall · Volleyfi · Equiyou · Bright Quotes · Flexi Connect · Gopala · ServicePack · QuickSmart · Qaruh
 
-**What clients say**
-
-- **OmniKit.ai, CTO**: SCT took full ownership of frontend, backend and CI/CD, shipping with zero-downtime deployments.
-- **Maeen Group, Director of Digital Transformation**: the OmniKit SaaS platform gave their diversified group one unified digital ecosystem.
-
-Read the full testimonials on [sct.technology](https://sct.technology).
-
 ## 📬 Work with us
 
 Have an idea? Let's build it together.
